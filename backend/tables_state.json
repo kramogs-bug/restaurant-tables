@@ -1,0 +1,72 @@
+[
+  {
+    "id": "t1",
+    "number": "T1",
+    "capacity": "4-6 PAX",
+    "status": "available",
+    "x": 15,
+    "y": 15,
+    "width": 20,
+    "height": 15
+  },
+  {
+    "id": "t2",
+    "number": "T2",
+    "capacity": "4-6 PAX",
+    "status": "available",
+    "x": 40,
+    "y": 15,
+    "width": 20,
+    "height": 15
+  },
+  {
+    "id": "t3",
+    "number": "T3",
+    "capacity": "8-10 PAX",
+    "status": "available",
+    "x": 65,
+    "y": 15,
+    "width": 25,
+    "height": 15
+  },
+  {
+    "id": "t4",
+    "number": "T4",
+    "capacity": "8-10 PAX",
+    "status": "available",
+    "x": 15,
+    "y": 40,
+    "width": 25,
+    "height": 15
+  },
+  {
+    "id": "t5",
+    "number": "T5",
+    "capacity": "4-6 PAX",
+    "status": "available",
+    "x": 45,
+    "y": 50,
+    "width": 20,
+    "height": 15
+  },
+  {
+    "id": "t6",
+    "number": "T6",
+    "capacity": "8-10 PAX",
+    "status": "available",
+    "x": 70,
+    "y": 40,
+    "width": 25,
+    "height": 15
+  },
+  {
+    "id": "t7",
+    "number": "T7",
+    "capacity": "8-10 PAX",
+    "status": "available",
+    "x": 35,
+    "y": 75,
+    "width": 30,
+    "height": 15
+  }
+]
